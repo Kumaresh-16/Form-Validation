@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form-Validation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Create Your Account</h1>
+    <form id="form-Validate">
+
+        <div class="form-group">
+            <label for="">User Name</label>
+            <input type="text" id="userName" placeholder="Enter Your Name">
+            <span id="uName-error"></span>
+        </div>
+        <div class="form-group">
+            <label for="">Email</label>
+            <input type="text" id="email" placeholder="Enter Your Email">
+            <span id="mail-error"></span>
+        </div>
+        <div class="form-group">
+            <label for="">Password</label>
+            <input type="password" id="password" placeholder="Enter Your Password">
+            <span id="password-error"></span>
+        </div>
+        <div class="form-group">
+            <label for="">Confirm Password</label>
+            <input type="password" id="confirmPassword" placeholder="Enter Your Confirm Password">
+            <span id="cPassword-error"></span>
+        </div>
+        <button>Submit</button>
+    </form>
+
+
+    <script src="main.js"></script>
+
+</body>
+
+</html>

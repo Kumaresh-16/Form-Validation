@@ -1,0 +1,62 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1 {
+    text-align: center;
+    color:  rgb(71, 71, 150);
+    margin-bottom: 50px;
+}
+
+body{
+    margin-top: 100px;
+}
+
+#form-Validate {
+    border: 1px solid rgb(202, 198, 198);
+    width: 30vw;
+    min-width: 300px;
+    height: 60vh;
+    box-shadow: 2px 2px 5px pink;
+    margin: auto;
+    display: grid;
+    padding: 20px;
+}
+
+#form-Validate .form-group {
+    display: flex;
+    flex-direction: column;
+    margin-top: auto;
+}
+
+#form-Validate .form-group label{
+    font-size: 25px;
+    color:  rgb(71, 71, 150);
+    margin-bottom: 10px;
+}
+
+#form-Validate .form-group input {
+    height: 40px;
+    border-radius: 5px;
+    border: none;
+    outline:none;
+    border-bottom: 1px solid rgb(211, 207, 207);
+    font-size: 18px;
+    padding: 5px;
+}
+
+#form-Validate button {
+    height: 40px;
+    margin-top: 50px;
+    background-color: rgb(71, 71, 150);
+    color: white;
+    border-radius: 5px;
+    font-size: 20px;
+}
+
+#form-Validate .form-group span {
+    color: red;
+    margin-top: 10px;
+}
